@@ -1,34 +1,60 @@
-# Gradle files
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+www/
+coverage/
+
+# IDE & Editors
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Angular
+*.ngfactory.ts
+*.ngstyle.ts
+*.ngsummary.json
+*.ngmodule.ngfactory.ts
+
+# Testing
+karma-reports/
+junit/
+
+# Lint
+eslintcache/
+
+# Temporary files
+tmp/
+temp/
+
+# Android (Capacitor)
+android/
+ios/
+*.apk
+*.aab
+*.ap_
+*.ipa
+
+# Gradle
 .gradle/
 build/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
